@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="23" result="Passed" total="23" passed="23" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-10-31 15:18:14Z" end-time="2026-10-31 15:18:34Z" duration="19.8440184">
+  <test-suite type="TestSuite" id="1034" name="Shadow Blade" fullname="Shadow Blade" runstate="Runnable" testcasecount="23" result="Passed" start-time="2026-10-31 15:18:14Z" end-time="2026-10-31 15:18:34Z" duration="19.844018" total="23" passed="23" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <test-suite type="Assembly" id="1028" name="Game.Tests.PlayMode.dll" fullname="C:/Users/himan/Desktop/game/ShadowBlade/Library/ScriptAssemblies/Game.Tests.PlayMode.dll" runstate="Runnable" testcasecount="23" result="Passed" start-time="2026-10-31 15:18:14Z" end-time="2026-10-31 15:18:34Z" duration="19.834559" total="23" passed="23" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="20476" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <test-suite type="TestSuite" id="1029" name="Game" fullname="Game" runstate="Runnable" testcasecount="23" result="Passed" start-time="2026-10-31 15:18:14Z" end-time="2026-10-31 15:18:34Z" duration="19.821801" total="23" passed="23" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1030" name="Tests" fullname="Game.Tests" runstate="Runnable" testcasecount="23" result="Passed" start-time="2026-10-31 15:18:14Z" end-time="2026-10-31 15:18:34Z" duration="19.805027" total="23" passed="23" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestFixture" id="1001" name="BootFlowTests" fullname="Game.Tests.BootFlowTests" classname="Game.Tests.BootFlowTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-10-31 15:18:14Z" end-time="2026-10-31 15:18:18Z" duration="3.773687" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1003" name="Boot_AfterTraining_LoadsMainMenu_WithManagers" fullname="Game.Tests.BootFlowTests.Boot_AfterTraining_LoadsMainMenu_WithManagers" methodname="Boot_AfterTraining_LoadsMainMenu_WithManagers" classname="Game.Tests.BootFlowTests" runstate="Runnable" seed="1755968084" result="Passed" start-time="2026-10-31 15:18:14Z" end-time="2026-10-31 15:18:16Z" duration="1.617496" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1002" name="Boot_OnFirstLaunch_StartsTraining" fullname="Game.Tests.BootFlowTests.Boot_OnFirstLaunch_StartsTraining" methodname="Boot_OnFirstLaunch_StartsTraining" classname="Game.Tests.BootFlowTests" runstate="Runnable" seed="732038838" result="Passed" start-time="2026-10-31 15:18:16Z" end-time="2026-10-31 15:18:18Z" duration="2.130431" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1004" name="BossTests" fullname="Game.Tests.BossTests" classname="Game.Tests.BossTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-10-31 15:18:18Z" end-time="2026-10-31 15:18:25Z" duration="7.127345" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1006" name="HitsDuringInvulnerability_AreIgnored_DashTakesTwo" fullname="Game.Tests.BossTests.HitsDuringInvulnerability_AreIgnored_DashTakesTwo" methodname="HitsDuringInvulnerability_AreIgnored_DashTakesTwo" classname="Game.Tests.BossTests" runstate="Runnable" seed="2030474812" result="Passed" start-time="2026-10-31 15:18:18Z" end-time="2026-10-31 15:18:18Z" duration="0.236007" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1007" name="LosingAllHealth_KillsTheBoss" fullname="Game.Tests.BossTests.LosingAllHealth_KillsTheBoss" methodname="LosingAllHealth_KillsTheBoss" classname="Game.Tests.BossTests" runstate="Runnable" seed="1476457001" result="Passed" start-time="2026-10-31 15:18:18Z" end-time="2026-10-31 15:18:25Z" duration="6.637430" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1005" name="Shuriken_TakesOneHealth_AndDoesNotKill" fullname="Game.Tests.BossTests.Shuriken_TakesOneHealth_AndDoesNotKill" methodname="Shuriken_TakesOneHealth_AndDoesNotKill" classname="Game.Tests.BossTests" runstate="Runnable" seed="1902012662" result="Passed" start-time="2026-10-31 15:18:25Z" end-time="2026-10-31 15:18:25Z" duration="0.234801" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1008" name="CombatTests" fullname="Game.Tests.CombatTests" classname="Game.Tests.CombatTests" runstate="Runnable" testcasecount="9" result="Passed" start-time="2026-10-31 15:18:25Z" end-time="2026-10-31 15:18:34Z" duration="8.831860" total="9" passed="9" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1017" name="CoinPickup_IsSavedImmediately" fullname="Game.Tests.CombatTests.CoinPickup_IsSavedImmediately" methodname="CoinPickup_IsSavedImmediately" classname="Game.Tests.CombatTests" runstate="Runnable" seed="1039385027" result="Passed" start-time="2026-10-31 15:18:25Z" end-time="2026-10-31 15:18:26Z" duration="0.535079" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1012" name="Dash_CutsThroughTheShield_AndMovesAboutFourUnits" fullname="Game.Tests.CombatTests.Dash_CutsThroughTheShield_AndMovesAboutFourUnits" methodname="Dash_CutsThroughTheShield_AndMovesAboutFourUnits" classname="Game.Tests.CombatTests" runstate="Runnable" seed="86487359" result="Passed" start-time="2026-10-31 15:18:26Z" end-time="2026-10-31 15:18:26Z" duration="0.617055" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1016" name="Disguise_MakesAnAlertEnemyGiveUp" fullname="Game.Tests.CombatTests.Disguise_MakesAnAlertEnemyGiveUp" methodname="Disguise_MakesAnAlertEnemyGiveUp" classname="Game.Tests.CombatTests" runstate="Runnable" seed="131835141" result="Passed" start-time="2026-10-31 15:18:26Z" end-time="2026-10-31 15:18:27Z" duration="0.480862" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1013" name="EnemyHit_CostsALife_GivesIFrames_AndKeepsThePlayerInPlace" fullname="Game.Tests.CombatTests.EnemyHit_CostsALife_GivesIFrames_AndKeepsThePlayerInPlace" methodname="EnemyHit_CostsALife_GivesIFrames_AndKeepsThePlayerInPlace" classname="Game.Tests.CombatTests" runstate="Runnable" seed="2054360205" result="Passed" start-time="2026-10-31 15:18:27Z" end-time="2026-10-31 15:18:28Z" duration="0.849902" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1015" name="LosingTheLastLife_IsGameOver" fullname="Game.Tests.CombatTests.LosingTheLastLife_IsGameOver" methodname="LosingTheLastLife_IsGameOver" classname="Game.Tests.CombatTests" runstate="Runnable" seed="930024002" result="Passed" start-time="2026-10-31 15:18:28Z" end-time="2026-10-31 15:18:30Z" duration="1.866795" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1010" name="Shuriken_IsBlockedBySwordsmanFromTheFront" fullname="Game.Tests.CombatTests.Shuriken_IsBlockedBySwordsmanFromTheFront" methodname="Shuriken_IsBlockedBySwordsmanFromTheFront" classname="Game.Tests.CombatTests" runstate="Runnable" seed="1321962693" result="Passed" start-time="2026-10-31 15:18:30Z" end-time="2026-10-31 15:18:31Z" duration="1.366275" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1009" name="Shuriken_KillsSpearman" fullname="Game.Tests.CombatTests.Shuriken_KillsSpearman" methodname="Shuriken_KillsSpearman" classname="Game.Tests.CombatTests" runstate="Runnable" seed="73351498" result="Passed" start-time="2026-10-31 15:18:31Z" end-time="2026-10-31 15:18:32Z" duration="0.550077" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1011" name="Shuriken_KillsSwordsmanFromBehind" fullname="Game.Tests.CombatTests.Shuriken_KillsSwordsmanFromBehind" methodname="Shuriken_KillsSwordsmanFromBehind" classname="Game.Tests.CombatTests" runstate="Runnable" seed="849833154" result="Passed" start-time="2026-10-31 15:18:32Z" end-time="2026-10-31 15:18:32Z" duration="0.683455" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1014" name="TrapHit_IgnoresIFrames_AndRespawnsAtCheckpoint" fullname="Game.Tests.CombatTests.TrapHit_IgnoresIFrames_AndRespawnsAtCheckpoint" methodname="TrapHit_IgnoresIFrames_AndRespawnsAtCheckpoint" classname="Game.Tests.CombatTests" runstate="Runnable" seed="1142067958" result="Passed" start-time="2026-10-31 15:18:32Z" end-time="2026-10-31 15:18:34Z" duration="1.866731" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1018" name="PlayerMovementTests" fullname="Game.Tests.PlayerMovementTests" classname="Game.Tests.PlayerMovementTests" runstate="Runnable" testcasecount="9" result="Passed" start-time="2026-10-31 15:18:34Z" end-time="2026-10-31 15:18:34Z" duration="0.053517" total="9" passed="9" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1021" name="DoubleJump_WorksOncePerAirtime_AndResetsOnLanding" fullname="Game.Tests.PlayerMovementTests.DoubleJump_WorksOncePerAirtime_AndResetsOnLanding" methodname="DoubleJump_WorksOncePerAirtime_AndResetsOnLanding" classname="Game.Tests.PlayerMovementTests" runstate="Runnable" seed="859816439" result="Passed" start-time="2026-10-31 15:18:34Z" end-time="2026-10-31 15:18:34Z" duration="0.017499" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1019" name="HoldingJump_ReachesFullJumpHeight" fullname="Game.Tests.PlayerMovementTests.HoldingJump_ReachesFullJumpHeight" methodname="HoldingJump_ReachesFullJumpHeight" classname="Game.Tests.PlayerMovementTests" runstate="Runnable" seed="633296437" result="Passed" start-time="2026-10-31 15:18:34Z" end-time="2026-10-31 15:18:34Z" duration="0.001593" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1023" name="JumpLongAfterLeavingLedge_UsesTheDoubleJump" fullname="Game.Tests.PlayerMovementTests.JumpLongAfterLeavingLedge_UsesTheDoubleJump" methodname="JumpLongAfterLeavingLedge_UsesTheDoubleJump" classname="Game.Tests.PlayerMovementTests" runstate="Runnable" seed="1455173944" result="Passed" start-time="2026-10-31 15:18:34Z" end-time="2026-10-31 15:18:34Z" duration="0.001825" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1024" name="JumpPressedJustBeforeLanding_FiresOnLanding" fullname="Game.Tests.PlayerMovementTests.JumpPressedJustBeforeLanding_FiresOnLanding" methodname="JumpPressedJustBeforeLanding_FiresOnLanding" classname="Game.Tests.PlayerMovementTests" runstate="Runnable" seed="389965798" result="Passed" start-time="2026-10-31 15:18:34Z" end-time="2026-10-31 15:18:34Z" duration="0.002595" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1025" name="JumpPressedTooEarlyBeforeLanding_IsDropped" fullname="Game.Tests.PlayerMovementTests.JumpPressedTooEarlyBeforeLanding_IsDropped" methodname="JumpPressedTooEarlyBeforeLanding_IsDropped" classname="Game.Tests.PlayerMovementTests" runstate="Runnable" seed="1711176527" result="Passed" start-time="2026-10-31 15:18:34Z" end-time="2026-10-31 15:18:34Z" duration="0.002259" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1022" name="JumpShortlyAfterLeavingLedge_IsAGroundJump" fullname="Game.Tests.PlayerMovementTests.JumpShortlyAfterLeavingLedge_IsAGroundJump" methodname="JumpShortlyAfterLeavingLedge_IsAGroundJump" classname="Game.Tests.PlayerMovementTests" runstate="Runnable" seed="1996435886" result="Passed" start-time="2026-10-31 15:18:34Z" end-time="2026-10-31 15:18:34Z" duration="0.004615" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1026" name="Running_ReachesMaxSpeedQuickly" fullname="Game.Tests.PlayerMovementTests.Running_ReachesMaxSpeedQuickly" methodname="Running_ReachesMaxSpeedQuickly" classname="Game.Tests.PlayerMovementTests" runstate="Runnable" seed="694573825" result="Passed" start-time="2026-10-31 15:18:34Z" end-time="2026-10-31 15:18:34Z" duration="0.001541" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1027" name="States_FollowJumpFallLand" fullname="Game.Tests.PlayerMovementTests.States_FollowJumpFallLand" methodname="States_FollowJumpFallLand" classname="Game.Tests.PlayerMovementTests" runstate="Runnable" seed="634372944" result="Passed" start-time="2026-10-31 15:18:34Z" end-time="2026-10-31 15:18:34Z" duration="0.003176" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1020" name="TappingJump_IsMuchLowerThanHolding" fullname="Game.Tests.PlayerMovementTests.TappingJump_IsMuchLowerThanHolding" methodname="TappingJump_IsMuchLowerThanHolding" classname="Game.Tests.PlayerMovementTests" runstate="Runnable" seed="961132438" result="Passed" start-time="2026-10-31 15:18:34Z" end-time="2026-10-31 15:18:34Z" duration="0.001751" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[Saving results to: C:/Users/himan/AppData/LocalLow/PlaceholderStudio/Shadow Blade\TestResults.xml
+]]></output>
+            </test-case>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c6b0a626c9fabd24981579ada049fb4d, type: 3}
+  m_Name: PlayerMovementConfig
+  m_EditorClassIdentifier: Game.Runtime::Game.Data.PlayerMovementConfig
+  maxRunSpeed: 7
+  groundAcceleration: 70
+  groundDeceleration: 90
+  airAcceleration: 50
+  fullJumpHeight: 3.5
+  shortJumpHeight: 1.5
+  doubleJumpHeight: 2.5
+  timeToJumpApex: 0.4
+  maxAirJumps: 1
+  fallGravityMultiplier: 1.6
+  terminalFallSpeed: 20
+  coyoteTime: 0.05
+  jumpBufferTime: 0.1

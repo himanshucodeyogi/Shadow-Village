@@ -1,0 +1,448 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="63" result="Passed" total="63" passed="63" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-10-31 15:16:45Z" end-time="2026-10-31 15:16:58Z" duration="12.9064116">
+  <test-suite type="TestSuite" id="1000" name="Shadow Blade" fullname="Shadow Blade" runstate="Runnable" testcasecount="63" result="Passed" start-time="2026-10-31 15:16:45Z" end-time="2026-10-31 15:16:58Z" duration="12.906412" total="63" passed="63" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="EditMode" />
+    </properties>
+    <test-suite type="Assembly" id="1076" name="Game.Tests.EditMode.dll" fullname="C:/Users/himan/Desktop/game/ShadowBlade/Library/ScriptAssemblies/Game.Tests.EditMode.dll" runstate="Runnable" testcasecount="63" result="Passed" start-time="2026-10-31 15:16:45Z" end-time="2026-10-31 15:16:58Z" duration="12.895733" total="63" passed="63" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="19040" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="EditMode" />
+        <property name="EditorOnly" value="True" />
+      </properties>
+      <test-suite type="TestSuite" id="1077" name="Game" fullname="Game" runstate="Runnable" testcasecount="63" result="Passed" start-time="2026-10-31 15:16:45Z" end-time="2026-10-31 15:16:58Z" duration="12.894290" total="63" passed="63" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1078" name="Tests" fullname="Game.Tests" runstate="Runnable" testcasecount="63" result="Passed" start-time="2026-10-31 15:16:45Z" end-time="2026-10-31 15:16:58Z" duration="12.893136" total="63" passed="63" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestFixture" id="1001" name="DamageRulesTests" fullname="Game.Tests.DamageRulesTests" classname="Game.Tests.DamageRulesTests" runstate="Runnable" testcasecount="10" result="Passed" start-time="2026-10-31 15:16:45Z" end-time="2026-10-31 15:16:45Z" duration="0.048025" total="10" passed="10" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-suite type="ParameterizedMethod" id="1005" name="Invincibility_StopsEnemyAttacks_NotTraps" fullname="Game.Tests.DamageRulesTests.Invincibility_StopsEnemyAttacks_NotTraps" classname="Game.Tests.DamageRulesTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-10-31 15:16:45Z" end-time="2026-10-31 15:16:45Z" duration="0.032502" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1002" name="Invincibility_StopsEnemyAttacks_NotTraps(EnemyMelee,True)" fullname="Game.Tests.DamageRulesTests.Invincibility_StopsEnemyAttacks_NotTraps(EnemyMelee,True)" methodname="Invincibility_StopsEnemyAttacks_NotTraps" classname="Game.Tests.DamageRulesTests" runstate="Runnable" seed="130647514" result="Passed" start-time="2026-10-31 15:16:45Z" end-time="2026-10-31 15:16:45Z" duration="0.021322" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1003" name="Invincibility_StopsEnemyAttacks_NotTraps(EnemyProjectile,True)" fullname="Game.Tests.DamageRulesTests.Invincibility_StopsEnemyAttacks_NotTraps(EnemyProjectile,True)" methodname="Invincibility_StopsEnemyAttacks_NotTraps" classname="Game.Tests.DamageRulesTests" runstate="Runnable" seed="5563269" result="Passed" start-time="2026-10-31 15:16:45Z" end-time="2026-10-31 15:16:45Z" duration="0.000211" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1004" name="Invincibility_StopsEnemyAttacks_NotTraps(Trap,False)" fullname="Game.Tests.DamageRulesTests.Invincibility_StopsEnemyAttacks_NotTraps(Trap,False)" methodname="Invincibility_StopsEnemyAttacks_NotTraps" classname="Game.Tests.DamageRulesTests" runstate="Runnable" seed="658195843" result="Passed" start-time="2026-10-31 15:16:45Z" end-time="2026-10-31 15:16:45Z" duration="0.000140" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-case id="1006" name="NoInvincibility_NothingIsIgnored" fullname="Game.Tests.DamageRulesTests.NoInvincibility_NothingIsIgnored" methodname="NoInvincibility_NothingIsIgnored" classname="Game.Tests.DamageRulesTests" runstate="Runnable" seed="1482856909" result="Passed" start-time="2026-10-31 15:16:45Z" end-time="2026-10-31 15:16:45Z" duration="0.000429" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-suite type="ParameterizedMethod" id="1013" name="OnlyTraps_SendToCheckpoint" fullname="Game.Tests.DamageRulesTests.OnlyTraps_SendToCheckpoint" classname="Game.Tests.DamageRulesTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-10-31 15:16:45Z" end-time="2026-10-31 15:16:45Z" duration="0.001687" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1010" name="OnlyTraps_SendToCheckpoint(Trap,True)" fullname="Game.Tests.DamageRulesTests.OnlyTraps_SendToCheckpoint(Trap,True)" methodname="OnlyTraps_SendToCheckpoint" classname="Game.Tests.DamageRulesTests" runstate="Runnable" seed="1047919653" result="Passed" start-time="2026-10-31 15:16:45Z" end-time="2026-10-31 15:16:45Z" duration="0.000289" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1011" name="OnlyTraps_SendToCheckpoint(EnemyMelee,False)" fullname="Game.Tests.DamageRulesTests.OnlyTraps_SendToCheckpoint(EnemyMelee,False)" methodname="OnlyTraps_SendToCheckpoint" classname="Game.Tests.DamageRulesTests" runstate="Runnable" seed="159513918" result="Passed" start-time="2026-10-31 15:16:45Z" end-time="2026-10-31 15:16:45Z" duration="0.000126" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1012" name="OnlyTraps_SendToCheckpoint(EnemyProjectile,False)" fullname="Game.Tests.DamageRulesTests.OnlyTraps_SendToCheckpoint(EnemyProjectile,False)" methodname="OnlyTraps_SendToCheckpoint" classname="Game.Tests.DamageRulesTests" runstate="Runnable" seed="1861806956" result="Passed" start-time="2026-10-31 15:16:45Z" end-time="2026-10-31 15:16:45Z" duration="0.000106" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-case id="1007" name="Shield_BlocksShurikenFromTheFront" fullname="Game.Tests.DamageRulesTests.Shield_BlocksShurikenFromTheFront" methodname="Shield_BlocksShurikenFromTheFront" classname="Game.Tests.DamageRulesTests" runstate="Runnable" seed="1489146612" result="Passed" start-time="2026-10-31 15:16:45Z" end-time="2026-10-31 15:16:45Z" duration="0.000516" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1008" name="Shield_DoesNotBlockShurikenFromBehind" fullname="Game.Tests.DamageRulesTests.Shield_DoesNotBlockShurikenFromBehind" methodname="Shield_DoesNotBlockShurikenFromBehind" classname="Game.Tests.DamageRulesTests" runstate="Runnable" seed="177483070" result="Passed" start-time="2026-10-31 15:16:45Z" end-time="2026-10-31 15:16:45Z" duration="0.000173" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1009" name="Shield_NeverBlocksTheDash" fullname="Game.Tests.DamageRulesTests.Shield_NeverBlocksTheDash" methodname="Shield_NeverBlocksTheDash" classname="Game.Tests.DamageRulesTests" runstate="Runnable" seed="1944105783" result="Passed" start-time="2026-10-31 15:16:45Z" end-time="2026-10-31 15:16:45Z" duration="0.000162" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1014" name="LevelContentTests" fullname="Game.Tests.LevelContentTests" classname="Game.Tests.LevelContentTests" runstate="Runnable" testcasecount="25" result="Passed" start-time="2026-10-31 15:16:45Z" end-time="2026-10-31 15:16:58Z" duration="12.731280" total="25" passed="25" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-suite type="ParameterizedMethod" id="1032" name="Level_HasCheckpoints_AShrine_AndTheGameplayRig" fullname="Game.Tests.LevelContentTests.Level_HasCheckpoints_AShrine_AndTheGameplayRig" classname="Game.Tests.LevelContentTests" runstate="Runnable" testcasecount="5" result="Passed" start-time="2026-10-31 15:16:45Z" end-time="2026-10-31 15:16:49Z" duration="4.047771" total="5" passed="5" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1027" name="Level_HasCheckpoints_AShrine_AndTheGameplayRig(&quot;Assets/_Project/Scenes/Levels/Level_01.unity&quot;)" fullname="Game.Tests.LevelContentTests.Level_HasCheckpoints_AShrine_AndTheGameplayRig(&quot;Assets/_Project/Scenes/Levels/Level_01.unity&quot;)" methodname="Level_HasCheckpoints_AShrine_AndTheGameplayRig" classname="Game.Tests.LevelContentTests" runstate="Runnable" seed="1232107867" result="Passed" start-time="2026-10-31 15:16:45Z" end-time="2026-10-31 15:16:47Z" duration="1.906742" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1028" name="Level_HasCheckpoints_AShrine_AndTheGameplayRig(&quot;Assets/_Project/Scenes/Levels/Level_02.unity&quot;)" fullname="Game.Tests.LevelContentTests.Level_HasCheckpoints_AShrine_AndTheGameplayRig(&quot;Assets/_Project/Scenes/Levels/Level_02.unity&quot;)" methodname="Level_HasCheckpoints_AShrine_AndTheGameplayRig" classname="Game.Tests.LevelContentTests" runstate="Runnable" seed="755174545" result="Passed" start-time="2026-10-31 15:16:47Z" end-time="2026-10-31 15:16:47Z" duration="0.463825" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1029" name="Level_HasCheckpoints_AShrine_AndTheGameplayRig(&quot;Assets/_Project/Scenes/Levels/Level_03.unity&quot;)" fullname="Game.Tests.LevelContentTests.Level_HasCheckpoints_AShrine_AndTheGameplayRig(&quot;Assets/_Project/Scenes/Levels/Level_03.unity&quot;)" methodname="Level_HasCheckpoints_AShrine_AndTheGameplayRig" classname="Game.Tests.LevelContentTests" runstate="Runnable" seed="325783516" result="Passed" start-time="2026-10-31 15:16:48Z" end-time="2026-10-31 15:16:48Z" duration="0.676783" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1030" name="Level_HasCheckpoints_AShrine_AndTheGameplayRig(&quot;Assets/_Project/Scenes/Levels/Level_04.unity&quot;)" fullname="Game.Tests.LevelContentTests.Level_HasCheckpoints_AShrine_AndTheGameplayRig(&quot;Assets/_Project/Scenes/Levels/Level_04.unity&quot;)" methodname="Level_HasCheckpoints_AShrine_AndTheGameplayRig" classname="Game.Tests.LevelContentTests" runstate="Runnable" seed="1192403080" result="Passed" start-time="2026-10-31 15:16:48Z" end-time="2026-10-31 15:16:49Z" duration="0.548782" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1031" name="Level_HasCheckpoints_AShrine_AndTheGameplayRig(&quot;Assets/_Project/Scenes/Levels/Level_05.unity&quot;)" fullname="Game.Tests.LevelContentTests.Level_HasCheckpoints_AShrine_AndTheGameplayRig(&quot;Assets/_Project/Scenes/Levels/Level_05.unity&quot;)" methodname="Level_HasCheckpoints_AShrine_AndTheGameplayRig" classname="Game.Tests.LevelContentTests" runstate="Runnable" seed="775779730" result="Passed" start-time="2026-10-31 15:16:49Z" end-time="2026-10-31 15:16:49Z" duration="0.450262" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="ParameterizedMethod" id="1026" name="Level_HasThreeScrollsAndGems_WithUniqueIds" fullname="Game.Tests.LevelContentTests.Level_HasThreeScrollsAndGems_WithUniqueIds" classname="Game.Tests.LevelContentTests" runstate="Runnable" testcasecount="5" result="Passed" start-time="2026-10-31 15:16:49Z" end-time="2026-10-31 15:16:52Z" duration="2.426366" total="5" passed="5" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1021" name="Level_HasThreeScrollsAndGems_WithUniqueIds(&quot;Assets/_Project/Scenes/Levels/Level_01.unity&quot;)" fullname="Game.Tests.LevelContentTests.Level_HasThreeScrollsAndGems_WithUniqueIds(&quot;Assets/_Project/Scenes/Levels/Level_01.unity&quot;)" methodname="Level_HasThreeScrollsAndGems_WithUniqueIds" classname="Game.Tests.LevelContentTests" runstate="Runnable" seed="1290672716" result="Passed" start-time="2026-10-31 15:16:49Z" end-time="2026-10-31 15:16:50Z" duration="0.453390" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1022" name="Level_HasThreeScrollsAndGems_WithUniqueIds(&quot;Assets/_Project/Scenes/Levels/Level_02.unity&quot;)" fullname="Game.Tests.LevelContentTests.Level_HasThreeScrollsAndGems_WithUniqueIds(&quot;Assets/_Project/Scenes/Levels/Level_02.unity&quot;)" methodname="Level_HasThreeScrollsAndGems_WithUniqueIds" classname="Game.Tests.LevelContentTests" runstate="Runnable" seed="839721790" result="Passed" start-time="2026-10-31 15:16:50Z" end-time="2026-10-31 15:16:50Z" duration="0.431761" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1023" name="Level_HasThreeScrollsAndGems_WithUniqueIds(&quot;Assets/_Project/Scenes/Levels/Level_03.unity&quot;)" fullname="Game.Tests.LevelContentTests.Level_HasThreeScrollsAndGems_WithUniqueIds(&quot;Assets/_Project/Scenes/Levels/Level_03.unity&quot;)" methodname="Level_HasThreeScrollsAndGems_WithUniqueIds" classname="Game.Tests.LevelContentTests" runstate="Runnable" seed="637376034" result="Passed" start-time="2026-10-31 15:16:50Z" end-time="2026-10-31 15:16:51Z" duration="0.435878" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1024" name="Level_HasThreeScrollsAndGems_WithUniqueIds(&quot;Assets/_Project/Scenes/Levels/Level_04.unity&quot;)" fullname="Game.Tests.LevelContentTests.Level_HasThreeScrollsAndGems_WithUniqueIds(&quot;Assets/_Project/Scenes/Levels/Level_04.unity&quot;)" methodname="Level_HasThreeScrollsAndGems_WithUniqueIds" classname="Game.Tests.LevelContentTests" runstate="Runnable" seed="1751801976" result="Passed" start-time="2026-10-31 15:16:51Z" end-time="2026-10-31 15:16:51Z" duration="0.446691" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1025" name="Level_HasThreeScrollsAndGems_WithUniqueIds(&quot;Assets/_Project/Scenes/Levels/Level_05.unity&quot;)" fullname="Game.Tests.LevelContentTests.Level_HasThreeScrollsAndGems_WithUniqueIds(&quot;Assets/_Project/Scenes/Levels/Level_05.unity&quot;)" methodname="Level_HasThreeScrollsAndGems_WithUniqueIds" classname="Game.Tests.LevelContentTests" runstate="Runnable" seed="1637998895" result="Passed" start-time="2026-10-31 15:16:51Z" end-time="2026-10-31 15:16:52Z" duration="0.421467" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="ParameterizedMethod" id="1038" name="Level_UnlocksTheNextOne" fullname="Game.Tests.LevelContentTests.Level_UnlocksTheNextOne" classname="Game.Tests.LevelContentTests" runstate="Runnable" testcasecount="5" result="Passed" start-time="2026-10-31 15:16:52Z" end-time="2026-10-31 15:16:54Z" duration="2.193511" total="5" passed="5" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1033" name="Level_UnlocksTheNextOne(&quot;Assets/_Project/Scenes/Levels/Level_01.unity&quot;)" fullname="Game.Tests.LevelContentTests.Level_UnlocksTheNextOne(&quot;Assets/_Project/Scenes/Levels/Level_01.unity&quot;)" methodname="Level_UnlocksTheNextOne" classname="Game.Tests.LevelContentTests" runstate="Runnable" seed="137972871" result="Passed" start-time="2026-10-31 15:16:52Z" end-time="2026-10-31 15:16:52Z" duration="0.472279" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1034" name="Level_UnlocksTheNextOne(&quot;Assets/_Project/Scenes/Levels/Level_02.unity&quot;)" fullname="Game.Tests.LevelContentTests.Level_UnlocksTheNextOne(&quot;Assets/_Project/Scenes/Levels/Level_02.unity&quot;)" methodname="Level_UnlocksTheNextOne" classname="Game.Tests.LevelContentTests" runstate="Runnable" seed="74550191" result="Passed" start-time="2026-10-31 15:16:52Z" end-time="2026-10-31 15:16:53Z" duration="0.422848" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1035" name="Level_UnlocksTheNextOne(&quot;Assets/_Project/Scenes/Levels/Level_03.unity&quot;)" fullname="Game.Tests.LevelContentTests.Level_UnlocksTheNextOne(&quot;Assets/_Project/Scenes/Levels/Level_03.unity&quot;)" methodname="Level_UnlocksTheNextOne" classname="Game.Tests.LevelContentTests" runstate="Runnable" seed="5321638" result="Passed" start-time="2026-10-31 15:16:53Z" end-time="2026-10-31 15:16:53Z" duration="0.438191" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1036" name="Level_UnlocksTheNextOne(&quot;Assets/_Project/Scenes/Levels/Level_04.unity&quot;)" fullname="Game.Tests.LevelContentTests.Level_UnlocksTheNextOne(&quot;Assets/_Project/Scenes/Levels/Level_04.unity&quot;)" methodname="Level_UnlocksTheNextOne" classname="Game.Tests.LevelContentTests" runstate="Runnable" seed="2091162015" result="Passed" start-time="2026-10-31 15:16:53Z" end-time="2026-10-31 15:16:53Z" duration="0.430901" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1037" name="Level_UnlocksTheNextOne(&quot;Assets/_Project/Scenes/Levels/Level_05.unity&quot;)" fullname="Game.Tests.LevelContentTests.Level_UnlocksTheNextOne(&quot;Assets/_Project/Scenes/Levels/Level_05.unity&quot;)" methodname="Level_UnlocksTheNextOne" classname="Game.Tests.LevelContentTests" runstate="Runnable" seed="1987780427" result="Passed" start-time="2026-10-31 15:16:53Z" end-time="2026-10-31 15:16:54Z" duration="0.423225" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-case id="1016" name="Level01_HasAboutOneHundredFiftyCoins" fullname="Game.Tests.LevelContentTests.Level01_HasAboutOneHundredFiftyCoins" methodname="Level01_HasAboutOneHundredFiftyCoins" classname="Game.Tests.LevelContentTests" runstate="Runnable" seed="1673045405" result="Passed" start-time="2026-10-31 15:16:54Z" end-time="2026-10-31 15:16:54Z" duration="0.448059" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1017" name="Level01_HasALightEnemyMix_AndFiveLives" fullname="Game.Tests.LevelContentTests.Level01_HasALightEnemyMix_AndFiveLives" methodname="Level01_HasALightEnemyMix_AndFiveLives" classname="Game.Tests.LevelContentTests" runstate="Runnable" seed="771869776" result="Passed" start-time="2026-10-31 15:16:54Z" end-time="2026-10-31 15:16:55Z" duration="0.444735" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1018" name="Level01_HasAllFourTrapTypes_AndADeathZone" fullname="Game.Tests.LevelContentTests.Level01_HasAllFourTrapTypes_AndADeathZone" methodname="Level01_HasAllFourTrapTypes_AndADeathZone" classname="Game.Tests.LevelContentTests" runstate="Runnable" seed="670848087" result="Passed" start-time="2026-10-31 15:16:55Z" end-time="2026-10-31 15:16:55Z" duration="0.458301" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1015" name="Level01_HasFiveCheckpoints_AndAnExitShrine" fullname="Game.Tests.LevelContentTests.Level01_HasFiveCheckpoints_AndAnExitShrine" methodname="Level01_HasFiveCheckpoints_AndAnExitShrine" classname="Game.Tests.LevelContentTests" runstate="Runnable" seed="720267954" result="Passed" start-time="2026-10-31 15:16:55Z" end-time="2026-10-31 15:16:56Z" duration="0.455962" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1020" name="Level01_HasTutorialHints" fullname="Game.Tests.LevelContentTests.Level01_HasTutorialHints" methodname="Level01_HasTutorialHints" classname="Game.Tests.LevelContentTests" runstate="Runnable" seed="1685736351" result="Passed" start-time="2026-10-31 15:16:56Z" end-time="2026-10-31 15:16:56Z" duration="0.460654" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1019" name="Level01_SwitchOpensAGate" fullname="Game.Tests.LevelContentTests.Level01_SwitchOpensAGate" methodname="Level01_SwitchOpensAGate" classname="Game.Tests.LevelContentTests" runstate="Runnable" seed="1228672867" result="Passed" start-time="2026-10-31 15:16:56Z" end-time="2026-10-31 15:16:57Z" duration="0.434385" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1039" name="Level05_HasTheBoss_GuardingTheExitGate" fullname="Game.Tests.LevelContentTests.Level05_HasTheBoss_GuardingTheExitGate" methodname="Level05_HasTheBoss_GuardingTheExitGate" classname="Game.Tests.LevelContentTests" runstate="Runnable" seed="1335368977" result="Passed" start-time="2026-10-31 15:16:57Z" end-time="2026-10-31 15:16:57Z" duration="0.412754" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1041" name="MainMenu_HasAllScreens" fullname="Game.Tests.LevelContentTests.MainMenu_HasAllScreens" methodname="MainMenu_HasAllScreens" classname="Game.Tests.LevelContentTests" runstate="Runnable" seed="1598095549" result="Passed" start-time="2026-10-31 15:16:57Z" end-time="2026-10-31 15:16:57Z" duration="0.469474" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1042" name="SceneNames_MapLevelIdsToScenes" fullname="Game.Tests.LevelContentTests.SceneNames_MapLevelIdsToScenes" methodname="SceneNames_MapLevelIdsToScenes" classname="Game.Tests.LevelContentTests" runstate="Runnable" seed="644853564" result="Passed" start-time="2026-10-31 15:16:57Z" end-time="2026-10-31 15:16:57Z" duration="0.000807" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1040" name="Training_HasUnlimitedLives_HintsAndAShrine_LeadingToLevel01" fullname="Game.Tests.LevelContentTests.Training_HasUnlimitedLives_HintsAndAShrine_LeadingToLevel01" methodname="Training_HasUnlimitedLives_HintsAndAShrine_LeadingToLevel01" classname="Game.Tests.LevelContentTests" runstate="Runnable" seed="318674046" result="Passed" start-time="2026-10-31 15:16:57Z" end-time="2026-10-31 15:16:58Z" duration="0.474612" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1043" name="PlayerMovementConfigTests" fullname="Game.Tests.PlayerMovementConfigTests" classname="Game.Tests.PlayerMovementConfigTests" runstate="Runnable" testcasecount="5" result="Passed" start-time="2026-10-31 15:16:58Z" end-time="2026-10-31 15:16:58Z" duration="0.014069" total="5" passed="5" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1048" name="Defaults_MatchPrd" fullname="Game.Tests.PlayerMovementConfigTests.Defaults_MatchPrd" methodname="Defaults_MatchPrd" classname="Game.Tests.PlayerMovementConfigTests" runstate="Runnable" seed="1511814639" result="Passed" start-time="2026-10-31 15:16:58Z" end-time="2026-10-31 15:16:58Z" duration="0.004277" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1047" name="DoubleJumpVelocity_PeaksAtDoubleJumpHeight" fullname="Game.Tests.PlayerMovementConfigTests.DoubleJumpVelocity_PeaksAtDoubleJumpHeight" methodname="DoubleJumpVelocity_PeaksAtDoubleJumpHeight" classname="Game.Tests.PlayerMovementConfigTests" runstate="Runnable" seed="574009208" result="Passed" start-time="2026-10-31 15:16:58Z" end-time="2026-10-31 15:16:58Z" duration="0.000730" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1045" name="JumpVelocity_PeaksAfterTimeToApex" fullname="Game.Tests.PlayerMovementConfigTests.JumpVelocity_PeaksAfterTimeToApex" methodname="JumpVelocity_PeaksAfterTimeToApex" classname="Game.Tests.PlayerMovementConfigTests" runstate="Runnable" seed="104781784" result="Passed" start-time="2026-10-31 15:16:58Z" end-time="2026-10-31 15:16:58Z" duration="0.000421" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1044" name="JumpVelocity_PeaksAtFullJumpHeight" fullname="Game.Tests.PlayerMovementConfigTests.JumpVelocity_PeaksAtFullJumpHeight" methodname="JumpVelocity_PeaksAtFullJumpHeight" classname="Game.Tests.PlayerMovementConfigTests" runstate="Runnable" seed="393573298" result="Passed" start-time="2026-10-31 15:16:58Z" end-time="2026-10-31 15:16:58Z" duration="0.000327" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1046" name="ShortJumpVelocity_PeaksAtShortJumpHeight" fullname="Game.Tests.PlayerMovementConfigTests.ShortJumpVelocity_PeaksAtShortJumpHeight" methodname="ShortJumpVelocity_PeaksAtShortJumpHeight" classname="Game.Tests.PlayerMovementConfigTests" runstate="Runnable" seed="653744452" result="Passed" start-time="2026-10-31 15:16:58Z" end-time="2026-10-31 15:16:58Z" duration="0.000367" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1049" name="ProjectSettingsTests" fullname="Game.Tests.ProjectSettingsTests" classname="Game.Tests.ProjectSettingsTests" runstate="Runnable" testcasecount="18" result="Passed" start-time="2026-10-31 15:16:58Z" end-time="2026-10-31 15:16:58Z" duration="0.014517" total="18" passed="18" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1050" name="BuildSettings_ListGameScenesInBootOrder_ThenOnlyDevScenes" fullname="Game.Tests.ProjectSettingsTests.BuildSettings_ListGameScenesInBootOrder_ThenOnlyDevScenes" methodname="BuildSettings_ListGameScenesInBootOrder_ThenOnlyDevScenes" classname="Game.Tests.ProjectSettingsTests" runstate="Runnable" seed="1678068516" result="Passed" start-time="2026-10-31 15:16:58Z" end-time="2026-10-31 15:16:58Z" duration="0.006769" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-suite type="ParameterizedMethod" id="1060" name="PhysicsLayer_Exists" fullname="Game.Tests.ProjectSettingsTests.PhysicsLayer_Exists" classname="Game.Tests.ProjectSettingsTests" runstate="Runnable" testcasecount="9" result="Passed" start-time="2026-10-31 15:16:58Z" end-time="2026-10-31 15:16:58Z" duration="0.003108" total="9" passed="9" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1051" name="PhysicsLayer_Exists(&quot;Ground&quot;)" fullname="Game.Tests.ProjectSettingsTests.PhysicsLayer_Exists(&quot;Ground&quot;)" methodname="PhysicsLayer_Exists" classname="Game.Tests.ProjectSettingsTests" runstate="Runnable" seed="1803970549" result="Passed" start-time="2026-10-31 15:16:58Z" end-time="2026-10-31 15:16:58Z" duration="0.000977" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1052" name="PhysicsLayer_Exists(&quot;Player&quot;)" fullname="Game.Tests.ProjectSettingsTests.PhysicsLayer_Exists(&quot;Player&quot;)" methodname="PhysicsLayer_Exists" classname="Game.Tests.ProjectSettingsTests" runstate="Runnable" seed="1603374498" result="Passed" start-time="2026-10-31 15:16:58Z" end-time="2026-10-31 15:16:58Z" duration="0.000125" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1053" name="PhysicsLayer_Exists(&quot;Enemy&quot;)" fullname="Game.Tests.ProjectSettingsTests.PhysicsLayer_Exists(&quot;Enemy&quot;)" methodname="PhysicsLayer_Exists" classname="Game.Tests.ProjectSettingsTests" runstate="Runnable" seed="1812335503" result="Passed" start-time="2026-10-31 15:16:58Z" end-time="2026-10-31 15:16:58Z" duration="0.000076" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1054" name="PhysicsLayer_Exists(&quot;PlayerAttack&quot;)" fullname="Game.Tests.ProjectSettingsTests.PhysicsLayer_Exists(&quot;PlayerAttack&quot;)" methodname="PhysicsLayer_Exists" classname="Game.Tests.ProjectSettingsTests" runstate="Runnable" seed="167501279" result="Passed" start-time="2026-10-31 15:16:58Z" end-time="2026-10-31 15:16:58Z" duration="0.000075" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1055" name="PhysicsLayer_Exists(&quot;EnemyAttack&quot;)" fullname="Game.Tests.ProjectSettingsTests.PhysicsLayer_Exists(&quot;EnemyAttack&quot;)" methodname="PhysicsLayer_Exists" classname="Game.Tests.ProjectSettingsTests" runstate="Runnable" seed="1440748027" result="Passed" start-time="2026-10-31 15:16:58Z" end-time="2026-10-31 15:16:58Z" duration="0.000076" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1056" name="PhysicsLayer_Exists(&quot;Hazard&quot;)" fullname="Game.Tests.ProjectSettingsTests.PhysicsLayer_Exists(&quot;Hazard&quot;)" methodname="PhysicsLayer_Exists" classname="Game.Tests.ProjectSettingsTests" runstate="Runnable" seed="24814274" result="Passed" start-time="2026-10-31 15:16:58Z" end-time="2026-10-31 15:16:58Z" duration="0.000073" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1057" name="PhysicsLayer_Exists(&quot;Collectible&quot;)" fullname="Game.Tests.ProjectSettingsTests.PhysicsLayer_Exists(&quot;Collectible&quot;)" methodname="PhysicsLayer_Exists" classname="Game.Tests.ProjectSettingsTests" runstate="Runnable" seed="646648618" result="Passed" start-time="2026-10-31 15:16:58Z" end-time="2026-10-31 15:16:58Z" duration="0.000072" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1058" name="PhysicsLayer_Exists(&quot;Interactable&quot;)" fullname="Game.Tests.ProjectSettingsTests.PhysicsLayer_Exists(&quot;Interactable&quot;)" methodname="PhysicsLayer_Exists" classname="Game.Tests.ProjectSettingsTests" runstate="Runnable" seed="1139147898" result="Passed" start-time="2026-10-31 15:16:58Z" end-time="2026-10-31 15:16:58Z" duration="0.000074" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1059" name="PhysicsLayer_Exists(&quot;Trigger&quot;)" fullname="Game.Tests.ProjectSettingsTests.PhysicsLayer_Exists(&quot;Trigger&quot;)" methodname="PhysicsLayer_Exists" classname="Game.Tests.ProjectSettingsTests" runstate="Runnable" seed="17373622" result="Passed" start-time="2026-10-31 15:16:58Z" end-time="2026-10-31 15:16:58Z" duration="0.000072" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="ParameterizedMethod" id="1069" name="PhysicsLayers_CollideAsSpecified" fullname="Game.Tests.ProjectSettingsTests.PhysicsLayers_CollideAsSpecified" classname="Game.Tests.ProjectSettingsTests" runstate="Runnable" testcasecount="8" result="Passed" start-time="2026-10-31 15:16:58Z" end-time="2026-10-31 15:16:58Z" duration="0.003224" total="8" passed="8" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1061" name="PhysicsLayers_CollideAsSpecified(&quot;PlayerAttack&quot;,&quot;Enemy&quot;,True)" fullname="Game.Tests.ProjectSettingsTests.PhysicsLayers_CollideAsSpecified(&quot;PlayerAttack&quot;,&quot;Enemy&quot;,True)" methodname="PhysicsLayers_CollideAsSpecified" classname="Game.Tests.ProjectSettingsTests" runstate="Runnable" seed="1763275280" result="Passed" start-time="2026-10-31 15:16:58Z" end-time="2026-10-31 15:16:58Z" duration="0.001255" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1062" name="PhysicsLayers_CollideAsSpecified(&quot;EnemyAttack&quot;,&quot;Player&quot;,True)" fullname="Game.Tests.ProjectSettingsTests.PhysicsLayers_CollideAsSpecified(&quot;EnemyAttack&quot;,&quot;Player&quot;,True)" methodname="PhysicsLayers_CollideAsSpecified" classname="Game.Tests.ProjectSettingsTests" runstate="Runnable" seed="1127088535" result="Passed" start-time="2026-10-31 15:16:58Z" end-time="2026-10-31 15:16:58Z" duration="0.000113" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1063" name="PhysicsLayers_CollideAsSpecified(&quot;Player&quot;,&quot;Hazard&quot;,True)" fullname="Game.Tests.ProjectSettingsTests.PhysicsLayers_CollideAsSpecified(&quot;Player&quot;,&quot;Hazard&quot;,True)" methodname="PhysicsLayers_CollideAsSpecified" classname="Game.Tests.ProjectSettingsTests" runstate="Runnable" seed="1366080272" result="Passed" start-time="2026-10-31 15:16:58Z" end-time="2026-10-31 15:16:58Z" duration="0.000091" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1064" name="PhysicsLayers_CollideAsSpecified(&quot;PlayerAttack&quot;,&quot;Interactable&quot;,True)" fullname="Game.Tests.ProjectSettingsTests.PhysicsLayers_CollideAsSpecified(&quot;PlayerAttack&quot;,&quot;Interactable&quot;,True)" methodname="PhysicsLayers_CollideAsSpecified" classname="Game.Tests.ProjectSettingsTests" runstate="Runnable" seed="971432228" result="Passed" start-time="2026-10-31 15:16:58Z" end-time="2026-10-31 15:16:58Z" duration="0.000089" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1065" name="PhysicsLayers_CollideAsSpecified(&quot;Player&quot;,&quot;Enemy&quot;,False)" fullname="Game.Tests.ProjectSettingsTests.PhysicsLayers_CollideAsSpecified(&quot;Player&quot;,&quot;Enemy&quot;,False)" methodname="PhysicsLayers_CollideAsSpecified" classname="Game.Tests.ProjectSettingsTests" runstate="Runnable" seed="330543482" result="Passed" start-time="2026-10-31 15:16:58Z" end-time="2026-10-31 15:16:58Z" duration="0.000089" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1066" name="PhysicsLayers_CollideAsSpecified(&quot;Enemy&quot;,&quot;Enemy&quot;,False)" fullname="Game.Tests.ProjectSettingsTests.PhysicsLayers_CollideAsSpecified(&quot;Enemy&quot;,&quot;Enemy&quot;,False)" methodname="PhysicsLayers_CollideAsSpecified" classname="Game.Tests.ProjectSettingsTests" runstate="Runnable" seed="577707394" result="Passed" start-time="2026-10-31 15:16:58Z" end-time="2026-10-31 15:16:58Z" duration="0.000091" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1067" name="PhysicsLayers_CollideAsSpecified(&quot;PlayerAttack&quot;,&quot;Player&quot;,False)" fullname="Game.Tests.ProjectSettingsTests.PhysicsLayers_CollideAsSpecified(&quot;PlayerAttack&quot;,&quot;Player&quot;,False)" methodname="PhysicsLayers_CollideAsSpecified" classname="Game.Tests.ProjectSettingsTests" runstate="Runnable" seed="2122268006" result="Passed" start-time="2026-10-31 15:16:58Z" end-time="2026-10-31 15:16:58Z" duration="0.000089" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1068" name="PhysicsLayers_CollideAsSpecified(&quot;Enemy&quot;,&quot;Hazard&quot;,False)" fullname="Game.Tests.ProjectSettingsTests.PhysicsLayers_CollideAsSpecified(&quot;Enemy&quot;,&quot;Hazard&quot;,False)" methodname="PhysicsLayers_CollideAsSpecified" classname="Game.Tests.ProjectSettingsTests" runstate="Runnable" seed="1281129840" result="Passed" start-time="2026-10-31 15:16:58Z" end-time="2026-10-31 15:16:58Z" duration="0.000088" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+          </test-suite>
+          <test-suite type="TestFixture" id="1070" name="SaveSystemTests" fullname="Game.Tests.SaveSystemTests" classname="Game.Tests.SaveSystemTests" runstate="Runnable" testcasecount="5" result="Passed" start-time="2026-10-31 15:16:58Z" end-time="2026-10-31 15:16:58Z" duration="0.082762" total="5" passed="5" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1074" name="BothFilesCorrupt_GivesFreshSave_WithoutThrowing" fullname="Game.Tests.SaveSystemTests.BothFilesCorrupt_GivesFreshSave_WithoutThrowing" methodname="BothFilesCorrupt_GivesFreshSave_WithoutThrowing" classname="Game.Tests.SaveSystemTests" runstate="Runnable" seed="2057525813" result="Passed" start-time="2026-10-31 15:16:58Z" end-time="2026-10-31 15:16:58Z" duration="0.025838" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[
+IgnoreFailingMessages:true
+[SaveSystem] Ignoring unreadable save save.json: JSON parse error: Invalid value.
+[SaveSystem] Ignoring unreadable save save.bak.json: JSON parse error: Invalid value.
+
+IgnoreFailingMessages:false
+]]></output>
+            </test-case>
+            <test-case id="1073" name="CorruptMainFile_FallsBackToBackup" fullname="Game.Tests.SaveSystemTests.CorruptMainFile_FallsBackToBackup" methodname="CorruptMainFile_FallsBackToBackup" classname="Game.Tests.SaveSystemTests" runstate="Runnable" seed="377394215" result="Passed" start-time="2026-10-31 15:16:58Z" end-time="2026-10-31 15:16:58Z" duration="0.032469" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[[SaveSystem] Ignoring unreadable save save.json: JSON parse error: Missing a name for object member.
+]]></output>
+            </test-case>
+            <test-case id="1071" name="NoFile_GivesFreshSave_WithFirstLevelUnlocked" fullname="Game.Tests.SaveSystemTests.NoFile_GivesFreshSave_WithFirstLevelUnlocked" methodname="NoFile_GivesFreshSave_WithFirstLevelUnlocked" classname="Game.Tests.SaveSystemTests" runstate="Runnable" seed="2113301689" result="Passed" start-time="2026-10-31 15:16:58Z" end-time="2026-10-31 15:16:58Z" duration="0.000649" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1072" name="SavedData_LoadsBack" fullname="Game.Tests.SaveSystemTests.SavedData_LoadsBack" methodname="SavedData_LoadsBack" classname="Game.Tests.SaveSystemTests" runstate="Runnable" seed="372041628" result="Passed" start-time="2026-10-31 15:16:58Z" end-time="2026-10-31 15:16:58Z" duration="0.010064" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1075" name="SaveFromNewerBuild_IsNotLoaded" fullname="Game.Tests.SaveSystemTests.SaveFromNewerBuild_IsNotLoaded" methodname="SaveFromNewerBuild_IsNotLoaded" classname="Game.Tests.SaveSystemTests" runstate="Runnable" seed="61002832" result="Passed" start-time="2026-10-31 15:16:58Z" end-time="2026-10-31 15:16:58Z" duration="0.012112" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[[SaveSystem] Save version 2 is newer than this build; ignoring it.
+Saving results to: C:/Users/himan/AppData/LocalLow/PlaceholderStudio/Shadow Blade\TestResults.xml
+]]></output>
+            </test-case>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

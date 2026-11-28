@@ -1,0 +1,7 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Unity native build tooling cache (not covered by ShadowBlade/.gitignore)
+/ShadowBlade/.utmp/
